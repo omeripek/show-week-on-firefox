@@ -11,3 +11,4 @@ Fixed date format.
 
 ## To do list
 - Change icons to week numbers.
+- Add important things list
